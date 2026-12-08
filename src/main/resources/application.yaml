@@ -9,6 +9,6 @@ spring:
       server:
         git:
           uri: ${CONFIG_GIT_URI:https://github.com/BryanPool99/bank-config-repo.git}
-          default-label: ${CONFIG_GIT_LABEL:main}
+          default-label: ${CONFIG_GIT_LABEL:phase2-completed}
           clone-on-start: true
           force-pull: true
